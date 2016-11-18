@@ -10,7 +10,8 @@ A lot of these issues could be solved without having to rewrite the whole thing,
 With all that in mind, I considered rewriting the whole thing in another language. The first language that came to mind was Go because of its excellent portability and speed (for a GC'd language anyway). I have some issues with the language, but it also has a lot of good things going for itself. After implementing the BinB Reader image descrambling in Go to see how well it worked, I was pleasantly surprised by well suited the language was for something like mindl and decided to go with it.
 
 Main pros of Go:
-* Speed. Descrambling images from BinB Reader turned out to be ~10 fucking times faster than Python. Seriously.
+* Speed. Descrambling an image from BinB Reader turned out to be ~10 fucking times faster than Python. Seriously.
+We're talking about a single image and not a bunch of images descrambled concurrently. Now imagine how much faster Go is going to be when you do that to a bunch of images concurrently.
 * Easy, cheap, and effective concurrency.
 * Portability. A single executable without the need to install additional crap.
 * Statically typed, meaning fewer unexpected bugs.

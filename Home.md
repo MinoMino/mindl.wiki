@@ -20,7 +20,7 @@ Main pros of Go:
 
 Main cons of Go:
 * I'm not nearly as productive in it compared to Python.
-* Doesn't have all the neat stuff Python can do to classes using special methods (e.g. __enter__(), __exit__(), etc.). Not to mention decorators.
+* Doesn't have all the neat stuff Python can do to classes using special methods (e.g. \_\_enter__(), \_\_exit__(), etc.). Not to mention decorators.
 * I wish the compiler would just shut up and compile sometimes.
 * Not a fan of the error handling at all.
 * Cannot fully implement a proper plugin system that works as nicely as it does with Python. Official plugin support is being worked on, though, so maybe eventually.
